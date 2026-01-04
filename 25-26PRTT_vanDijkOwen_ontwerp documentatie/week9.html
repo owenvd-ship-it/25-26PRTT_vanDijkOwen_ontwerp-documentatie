@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Week 9: User Flow & Context Preservation</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <div class="site-ident">Owen van Dijk <small>1GMD2</small></div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown">
+          <a href="week1.html" aria-haspopup="true" aria-expanded="false">Week 1 ▾</a>
+          <ul class="dropdown-menu" aria-label="Weken overzicht">
+            <li><a href="week1.html">Week 1</a></li>
+            <li><a href="week2.html">Week 2</a></li>
+            <li><a href="week3.html">Week 3</a></li>
+            <li><a href="week4.html">Week 4</a></li>
+            <li><a href="week5.html">Week 5</a></li>
+            <li><a href="week6.html">Week 6</a></li>
+            <li><a href="week7.html">Week 7</a></li>
+            <li><a href="week8.html">Week 8</a></li>
+            <li><a href="week9.html">Week 9</a></li>
+            <li><a href="week10.html">Week 10</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <a href="index.html" class="back-home" aria-label="Terug naar home">← Terug naar home</a>
+
+    <main class="intro">
+      <header>
+        <h1>Week 9: User Flow & Context Preservation</h1>
+        <time datetime="2025-12-01">Datum: 1 december 2025</time>
+      </header>
+
+      <article class="content">
+        <p>Deze week lag de focus op het uitbreiden van de user flow. Na het afronden van het 'Vertrek-scherm', ben ik gestart met het ontwerp van het specifieke 'Perron-scherm'.</p>
+
+        <h2>Visuele Hiërarchie</h2>
+        <p>Ik heb de visuele stijl van het vertrekscherm consequent doorgetrokken om eenheid te bewaren. Wel heb ik een bewuste afwijking gemaakt in de lay-out: de eerstvolgende trein die van het perron vertrekt, wordt uitvergroot weergegeven. De treinen die daarna komen, staan kleiner in de lijst. Hiermee leg ik de nadruk op de meest urgente informatie voor de reiziger op het perron.</p>
+
+        <h2>Prototyping Logic</h2>
+        <p>Ik heb veel aandacht besteed aan de 'wiring' (het linken) van de pagina's in Figma. Het correct instellen van 'Back'-acties en navigatiepaden was essentieel.</p>
+
+        <h2>State Persistence</h2>
+        <p>Een belangrijk detail was het vasthouden van de gebruikerscontext. Ik heb ervoor gezorgd dat keuzes worden 'onthouden'. Concreet: als een gebruiker op het vertrekscherm de taal naar Duits wijzigt en vervolgens doorklikt naar het perronscherm, blijft de interface in het Duits. Het zou een breuk in de gebruikservaring zijn als de app bij elke pagina-wissel zou terugspringen naar de standaardtaal (Nederlands).</p>
+
+        <h2>De link met UI/UX Design</h2>
+        <p>Mijn keuzes deze week draaien om continuïteit en focus:</p>
+        <ul>
+          <li><strong>Contextbehoud:</strong> In UX noemen we het onthouden van de taalinstelling State Persistence. Het voorkomt frustratie en onnodige kliks, wat cruciaal is voor een gestroomlijnde User Journey.</li>
+          <li><strong>Focus:</strong> Door de eerste trein groter te maken, pas ik de wetten van hiërarchie toe. De gebruiker hoeft niet te zoeken; de belangrijkste informatie springt er direct uit.</li>
+        </ul>
+      </article>
+    </main>
+
+  </body>
+</html>
